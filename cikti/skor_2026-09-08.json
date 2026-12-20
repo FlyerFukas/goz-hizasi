@@ -1,0 +1,3080 @@
+{
+ "tarih": "2026-09-08",
+ "kategoriler": {
+  "Bebek Bakim": {
+   "toplam": 173,
+   "bayer": 25,
+   "raf_payi": 14.5,
+   "bulunurluk": true,
+   "goz_hizasinda": 6,
+   "en_iyi_sira": 1,
+   "bayer_medyan": 649.7,
+   "kategori_medyan": 439.09,
+   "fiyat_endeksi": 1.48,
+   "rakipler": [
+    [
+     "Mustela",
+     39
+    ],
+    [
+     "Sudocrem",
+     27
+    ],
+    [
+     "Sebamed",
+     8
+    ],
+    [
+     "Siveno",
+     7
+    ],
+    [
+     "Weleda",
+     6
+    ],
+    [
+     "Baby Me",
+     5
+    ]
+   ],
+   "bayer_markalari": [
+    [
+     "Bepanthol",
+     25
+    ]
+   ],
+   "tip": "rekabete_acik",
+   "tum_dahil": {
+    "toplam": 209,
+    "bayer": 28,
+    "raf_payi": 13.4,
+    "bulunurluk": true,
+    "goz_hizasinda": 6,
+    "en_iyi_sira": 1,
+    "bayer_medyan": 649.9,
+    "kategori_medyan": 441.9,
+    "fiyat_endeksi": 1.47,
+    "rakipler": [
+     [
+      "Mustela",
+      39
+     ],
+     [
+      "Sudocrem",
+      27
+     ],
+     [
+      "Siveno",
+      19
+     ],
+     [
+      "Incia",
+      18
+     ],
+     [
+      "Sebamed",
+      8
+     ],
+     [
+      "Weleda",
+      6
+     ]
+    ],
+    "bayer_markalari": [
+     [
+      "Bepanthol",
+      28
+     ]
+    ]
+   },
+   "kanallar": {
+    "n11": {
+     "toplam": 40,
+     "bayer": 6,
+     "raf_payi": 15.0,
+     "bulunurluk": true,
+     "goz_hizasinda": 2,
+     "en_iyi_sira": 9,
+     "bayer_medyan": 615.84,
+     "kategori_medyan": 532.34,
+     "fiyat_endeksi": 1.16,
+     "rakipler": [
+      [
+       "Sudocrem",
+       19
+      ],
+      [
+       "Mustela",
+       5
+      ],
+      [
+       "Weleda",
+       4
+      ],
+      [
+       "Siveno",
+       2
+      ],
+      [
+       "Sebamed",
+       2
+      ],
+      [
+       "Dalin",
+       1
+      ]
+     ],
+     "bayer_markalari": [
+      [
+       "Bepanthol",
+       6
+      ]
+     ]
+    },
+    "trendyol": {
+     "toplam": 133,
+     "bayer": 19,
+     "raf_payi": 14.3,
+     "bulunurluk": true,
+     "goz_hizasinda": 4,
+     "en_iyi_sira": 1,
+     "bayer_medyan": 649.7,
+     "kategori_medyan": 430.48,
+     "fiyat_endeksi": 1.51,
+     "rakipler": [
+      [
+       "Mustela",
+       34
+      ],
+      [
+       "Sudocrem",
+       8
+      ],
+      [
+       "Sebamed",
+       6
+      ],
+      [
+       "Siveno",
+       5
+      ],
+      [
+       "Baby Me",
+       5
+      ],
+      [
+       "Hametol",
+       4
+      ]
+     ],
+     "bayer_markalari": [
+      [
+       "Bepanthol",
+       19
+      ]
+     ]
+    }
+   },
+   "aramalar": {
+    "pişik kremi": {
+     "toplam": 88,
+     "bayer": 12,
+     "raf_payi": 13.6,
+     "bulunurluk": true,
+     "goz_hizasinda": 3,
+     "en_iyi_sira": 4,
+     "bayer_medyan": 545.9,
+     "kategori_medyan": 440.5,
+     "fiyat_endeksi": 1.24,
+     "rakipler": [
+      [
+       "Mustela",
+       21
+      ],
+      [
+       "Sudocrem",
+       14
+      ],
+      [
+       "Sebamed",
+       5
+      ],
+      [
+       "Weleda",
+       3
+      ],
+      [
+       "Desitin",
+       3
+      ],
+      [
+       "Siveno",
+       2
+      ]
+     ],
+     "bayer_markalari": [
+      [
+       "Bepanthol",
+       12
+      ]
+     ]
+    },
+    "bebek pişik": {
+     "toplam": 85,
+     "bayer": 13,
+     "raf_payi": 15.3,
+     "bulunurluk": true,
+     "goz_hizasinda": 3,
+     "en_iyi_sira": 1,
+     "bayer_medyan": 649.7,
+     "kategori_medyan": 437.57,
+     "fiyat_endeksi": 1.48,
+     "rakipler": [
+      [
+       "Mustela",
+       18
+      ],
+      [
+       "Sudocrem",
+       13
+      ],
+      [
+       "Siveno",
+       5
+      ],
+      [
+       "Med Cover",
+       4
+      ],
+      [
+       "Sebamed",
+       3
+      ],
+      [
+       "Weleda",
+       3
+      ]
+     ],
+     "bayer_markalari": [
+      [
+       "Bepanthol",
+       13
+      ]
+     ]
+    }
+   },
+   "vitrin": {
+    "adet": 36,
+    "markalar": [
+     [
+      "Incia",
+      17
+     ],
+     [
+      "Siveno",
+      12
+     ],
+     [
+      "Trukid",
+      4
+     ],
+     [
+      "Bepanthol",
+      3
+     ]
+    ],
+    "bayer_adet": 3
+   }
+  },
+  "Yara Bakim": {
+   "toplam": 172,
+   "bayer": 16,
+   "raf_payi": 9.3,
+   "bulunurluk": true,
+   "goz_hizasinda": 7,
+   "en_iyi_sira": 1,
+   "bayer_medyan": 584.5,
+   "kategori_medyan": 807.44,
+   "fiyat_endeksi": 0.72,
+   "rakipler": [
+    [
+     "Actolind",
+     29
+    ],
+    [
+     "Fitolab",
+     8
+    ],
+    [
+     "Wealtivo",
+     6
+    ],
+    [
+     "Smith Nephew",
+     4
+    ],
+    [
+     "Scarex",
+     4
+    ],
+    [
+     "Genel Markalar",
+     4
+    ]
+   ],
+   "bayer_markalari": [
+    [
+     "Bepanthol",
+     16
+    ]
+   ],
+   "tip": "rekabete_acik",
+   "tum_dahil": {
+    "toplam": 188,
+    "bayer": 23,
+    "raf_payi": 12.2,
+    "bulunurluk": true,
+    "goz_hizasinda": 7,
+    "en_iyi_sira": 1,
+    "bayer_medyan": 679.38,
+    "kategori_medyan": 766.0,
+    "fiyat_endeksi": 0.89,
+    "rakipler": [
+     [
+      "Actolind",
+      29
+     ],
+     [
+      "Incia",
+      9
+     ],
+     [
+      "Fitolab",
+      8
+     ],
+     [
+      "Wealtivo",
+      6
+     ],
+     [
+      "Smith Nephew",
+      4
+     ],
+     [
+      "Scarex",
+      4
+     ]
+    ],
+    "bayer_markalari": [
+     [
+      "Bepanthol",
+      23
+     ]
+    ]
+   },
+   "kanallar": {
+    "n11": {
+     "toplam": 40,
+     "bayer": 8,
+     "raf_payi": 20.0,
+     "bulunurluk": true,
+     "goz_hizasinda": 5,
+     "en_iyi_sira": 1,
+     "bayer_medyan": 702.14,
+     "kategori_medyan": 1205.68,
+     "fiyat_endeksi": 0.58,
+     "rakipler": [
+      [
+       "Actolind",
+       5
+      ],
+      [
+       "Fitolab",
+       4
+      ],
+      [
+       "Muya",
+       2
+      ],
+      [
+       "Laviaderm",
+       1
+      ],
+      [
+       "Aquaphor",
+       1
+      ],
+      [
+       "Zonaks",
+       1
+      ]
+     ],
+     "bayer_markalari": [
+      [
+       "Bepanthol",
+       8
+      ]
+     ]
+    },
+    "trendyol": {
+     "toplam": 132,
+     "bayer": 8,
+     "raf_payi": 6.1,
+     "bulunurluk": true,
+     "goz_hizasinda": 2,
+     "en_iyi_sira": 1,
+     "bayer_medyan": 434.21,
+     "kategori_medyan": 623.19,
+     "fiyat_endeksi": 0.7,
+     "rakipler": [
+      [
+       "Actolind",
+       24
+      ],
+      [
+       "Wealtivo",
+       6
+      ],
+      [
+       "Smith Nephew",
+       4
+      ],
+      [
+       "Scarex",
+       4
+      ],
+      [
+       "Fitolab",
+       4
+      ],
+      [
+       "Genel Markalar",
+       4
+      ]
+     ],
+     "bayer_markalari": [
+      [
+       "Bepanthol",
+       8
+      ]
+     ]
+    }
+   },
+   "aramalar": {
+    "yara kremi": {
+     "toplam": 84,
+     "bayer": 7,
+     "raf_payi": 8.3,
+     "bulunurluk": true,
+     "goz_hizasinda": 5,
+     "en_iyi_sira": 1,
+     "bayer_medyan": 398.53,
+     "kategori_medyan": 880.54,
+     "fiyat_endeksi": 0.45,
+     "rakipler": [
+      [
+       "Actolind",
+       13
+      ],
+      [
+       "Fitolab",
+       7
+      ],
+      [
+       "Centesol",
+       3
+      ],
+      [
+       "Wealtivo",
+       3
+      ],
+      [
+       "Smith Nephew",
+       2
+      ],
+      [
+       "Clasy Care",
+       2
+      ]
+     ],
+     "bayer_markalari": [
+      [
+       "Bepanthol",
+       7
+      ]
+     ]
+    },
+    "yara jeli": {
+     "toplam": 88,
+     "bayer": 9,
+     "raf_payi": 10.2,
+     "bulunurluk": true,
+     "goz_hizasinda": 2,
+     "en_iyi_sira": 2,
+     "bayer_medyan": 679.38,
+     "kategori_medyan": 725.77,
+     "fiyat_endeksi": 0.94,
+     "rakipler": [
+      [
+       "Actolind",
+       16
+      ],
+      [
+       "Genel Markalar",
+       4
+      ],
+      [
+       "Getwell",
+       4
+      ],
+      [
+       "Muya",
+       3
+      ],
+      [
+       "Wealtivo",
+       3
+      ],
+      [
+       "Protefix",
+       2
+      ]
+     ],
+     "bayer_markalari": [
+      [
+       "Bepanthol",
+       9
+      ]
+     ]
+    }
+   },
+   "vitrin": {
+    "adet": 16,
+    "markalar": [
+     [
+      "Incia",
+      9
+     ],
+     [
+      "Bepanthol",
+      7
+     ]
+    ],
+    "bayer_adet": 7
+   }
+  },
+  "Nemlendirici": {
+   "toplam": 174,
+   "bayer": 11,
+   "raf_payi": 6.3,
+   "bulunurluk": true,
+   "goz_hizasinda": 2,
+   "en_iyi_sira": 3,
+   "bayer_medyan": 719.5,
+   "kategori_medyan": 349.9,
+   "fiyat_endeksi": 2.06,
+   "rakipler": [
+    [
+     "Nivea",
+     20
+    ],
+    [
+     "Bioderma",
+     13
+    ],
+    [
+     "Cire Aseptine",
+     7
+    ],
+    [
+     "Cerave",
+     6
+    ],
+    [
+     "Vaseline",
+     6
+    ],
+    [
+     "Maru Derm",
+     5
+    ]
+   ],
+   "bayer_markalari": [
+    [
+     "Bepanthol",
+     11
+    ]
+   ],
+   "tip": "rekabete_acik",
+   "tum_dahil": {
+    "toplam": 278,
+    "bayer": 11,
+    "raf_payi": 4.0,
+    "bulunurluk": true,
+    "goz_hizasinda": 2,
+    "en_iyi_sira": 3,
+    "bayer_medyan": 719.5,
+    "kategori_medyan": 355.69,
+    "fiyat_endeksi": 2.02,
+    "rakipler": [
+     [
+      "Nivea",
+      104
+     ],
+     [
+      "Bioderma",
+      13
+     ],
+     [
+      "Yves Rocher",
+      12
+     ],
+     [
+      "Cire Aseptine",
+      7
+     ],
+     [
+      "Cerave",
+      6
+     ],
+     [
+      "Vaseline",
+      6
+     ]
+    ],
+    "bayer_markalari": [
+     [
+      "Bepanthol",
+      11
+     ]
+    ]
+   },
+   "kanallar": {
+    "n11": {
+     "toplam": 40,
+     "bayer": 8,
+     "raf_payi": 20.0,
+     "bulunurluk": true,
+     "goz_hizasinda": 2,
+     "en_iyi_sira": 3,
+     "bayer_medyan": 826.06,
+     "kategori_medyan": 386.94,
+     "fiyat_endeksi": 2.13,
+     "rakipler": [
+      [
+       "Bioderma",
+       8
+      ],
+      [
+       "Cire Aseptine",
+       6
+      ],
+      [
+       "Nivea",
+       2
+      ],
+      [
+       "MORFOSE",
+       1
+      ],
+      [
+       "Dove",
+       1
+      ],
+      [
+       "Sebamed",
+       1
+      ]
+     ],
+     "bayer_markalari": [
+      [
+       "Bepanthol",
+       8
+      ]
+     ]
+    },
+    "trendyol": {
+     "toplam": 134,
+     "bayer": 3,
+     "raf_payi": 2.2,
+     "bulunurluk": true,
+     "goz_hizasinda": 0,
+     "en_iyi_sira": 39,
+     "bayer_medyan": 719.5,
+     "kategori_medyan": 319.4,
+     "fiyat_endeksi": 2.25,
+     "rakipler": [
+      [
+       "Nivea",
+       18
+      ],
+      [
+       "Cerave",
+       6
+      ],
+      [
+       "Maru Derm",
+       5
+      ],
+      [
+       "Bioderma",
+       5
+      ],
+      [
+       "Vaseline",
+       5
+      ],
+      [
+       "The Bath Factory",
+       5
+      ]
+     ],
+     "bayer_markalari": [
+      [
+       "Bepanthol",
+       3
+      ]
+     ]
+    }
+   },
+   "aramalar": {
+    "nemlendirici krem": {
+     "toplam": 90,
+     "bayer": 5,
+     "raf_payi": 5.6,
+     "bulunurluk": true,
+     "goz_hizasinda": 1,
+     "en_iyi_sira": 4,
+     "bayer_medyan": 995.5,
+     "kategori_medyan": 349.9,
+     "fiyat_endeksi": 2.85,
+     "rakipler": [
+      [
+       "Bioderma",
+       10
+      ],
+      [
+       "Nivea",
+       7
+      ],
+      [
+       "Cerave",
+       5
+      ],
+      [
+       "Cire Aseptine",
+       4
+      ],
+      [
+       "Maru Derm",
+       4
+      ],
+      [
+       "Cream Co",
+       4
+      ]
+     ],
+     "bayer_markalari": [
+      [
+       "Bepanthol",
+       5
+      ]
+     ]
+    },
+    "vücut losyonu": {
+     "toplam": 84,
+     "bayer": 6,
+     "raf_payi": 7.1,
+     "bulunurluk": true,
+     "goz_hizasinda": 1,
+     "en_iyi_sira": 3,
+     "bayer_medyan": 688.06,
+     "kategori_medyan": 358.75,
+     "fiyat_endeksi": 1.92,
+     "rakipler": [
+      [
+       "Nivea",
+       13
+      ],
+      [
+       "Vaseline",
+       6
+      ],
+      [
+       "The Bath Factory",
+       5
+      ],
+      [
+       "Isana",
+       4
+      ],
+      [
+       "Bioderma",
+       3
+      ],
+      [
+       "Cire Aseptine",
+       3
+      ]
+     ],
+     "bayer_markalari": [
+      [
+       "Bepanthol",
+       6
+      ]
+     ]
+    }
+   },
+   "vitrin": {
+    "adet": 104,
+    "markalar": [
+     [
+      "Nivea",
+      84
+     ],
+     [
+      "Yves Rocher",
+      9
+     ],
+     [
+      "Voop",
+      4
+     ],
+     [
+      "Dermavit",
+      4
+     ],
+     [
+      "Neutrogena",
+      3
+     ]
+    ],
+    "bayer_adet": 0
+   }
+  },
+  "Atopik / Egzama": {
+   "toplam": 169,
+   "bayer": 19,
+   "raf_payi": 11.2,
+   "bulunurluk": true,
+   "goz_hizasinda": 7,
+   "en_iyi_sira": 1,
+   "bayer_medyan": 398.53,
+   "kategori_medyan": 456.83,
+   "fiyat_endeksi": 0.87,
+   "rakipler": [
+    [
+     "Egs Derma Delete",
+     10
+    ],
+    [
+     "Bioderma",
+     9
+    ],
+    [
+     "Ducray",
+     7
+    ],
+    [
+     "Dexeryl",
+     6
+    ],
+    [
+     "Hasasin Ilac",
+     6
+    ],
+    [
+     "Mustela",
+     5
+    ]
+   ],
+   "bayer_markalari": [
+    [
+     "Bepanthol",
+     19
+    ]
+   ],
+   "tip": "rekabete_acik",
+   "tum_dahil": {
+    "toplam": 181,
+    "bayer": 19,
+    "raf_payi": 10.5,
+    "bulunurluk": true,
+    "goz_hizasinda": 7,
+    "en_iyi_sira": 1,
+    "bayer_medyan": 398.53,
+    "kategori_medyan": 456.83,
+    "fiyat_endeksi": 0.87,
+    "rakipler": [
+     [
+      "Naturaren",
+      12
+     ],
+     [
+      "Egs Derma Delete",
+      10
+     ],
+     [
+      "Bioderma",
+      9
+     ],
+     [
+      "Ducray",
+      7
+     ],
+     [
+      "Dexeryl",
+      6
+     ],
+     [
+      "Hasasin Ilac",
+      6
+     ]
+    ],
+    "bayer_markalari": [
+     [
+      "Bepanthol",
+      19
+     ]
+    ]
+   },
+   "kanallar": {
+    "n11": {
+     "toplam": 28,
+     "bayer": 3,
+     "raf_payi": 10.7,
+     "bulunurluk": true,
+     "goz_hizasinda": 3,
+     "en_iyi_sira": 1,
+     "bayer_medyan": 503.07,
+     "kategori_medyan": 895.19,
+     "fiyat_endeksi": 0.56,
+     "rakipler": [
+      [
+       "Babyton",
+       4
+      ],
+      [
+       "Bio Baby",
+       3
+      ],
+      [
+       "Uni Baby",
+       3
+      ],
+      [
+       "Atopalm",
+       2
+      ],
+      [
+       "Laviaderm",
+       1
+      ],
+      [
+       "Laufwunder",
+       1
+      ]
+     ],
+     "bayer_markalari": [
+      [
+       "Bepanthol",
+       3
+      ]
+     ]
+    },
+    "trendyol": {
+     "toplam": 141,
+     "bayer": 16,
+     "raf_payi": 11.3,
+     "bulunurluk": true,
+     "goz_hizasinda": 4,
+     "en_iyi_sira": 5,
+     "bayer_medyan": 398.53,
+     "kategori_medyan": 398.9,
+     "fiyat_endeksi": 1.0,
+     "rakipler": [
+      [
+       "Egs Derma Delete",
+       10
+      ],
+      [
+       "Bioderma",
+       9
+      ],
+      [
+       "Ducray",
+       7
+      ],
+      [
+       "Dexeryl",
+       6
+      ],
+      [
+       "Hasasin Ilac",
+       6
+      ],
+      [
+       "Mustela",
+       4
+      ]
+     ],
+     "bayer_markalari": [
+      [
+       "Bepanthol",
+       16
+      ]
+     ]
+    }
+   },
+   "aramalar": {
+    "egzama kremi": {
+     "toplam": 77,
+     "bayer": 10,
+     "raf_payi": 13.0,
+     "bulunurluk": true,
+     "goz_hizasinda": 6,
+     "en_iyi_sira": 1,
+     "bayer_medyan": 365.3,
+     "kategori_medyan": 417.71,
+     "fiyat_endeksi": 0.87,
+     "rakipler": [
+      [
+       "Ducray",
+       5
+      ],
+      [
+       "Zdrave",
+       4
+      ],
+      [
+       "Egs Derma Delete",
+       4
+      ],
+      [
+       "Bioderma",
+       3
+      ],
+      [
+       "Dexeryl",
+       3
+      ],
+      [
+       "Herseyi Kolay",
+       2
+      ]
+     ],
+     "bayer_markalari": [
+      [
+       "Bepanthol",
+       10
+      ]
+     ]
+    },
+    "atopik dermatit krem": {
+     "toplam": 92,
+     "bayer": 9,
+     "raf_payi": 9.8,
+     "bulunurluk": true,
+     "goz_hizasinda": 1,
+     "en_iyi_sira": 6,
+     "bayer_medyan": 618.18,
+     "kategori_medyan": 582.33,
+     "fiyat_endeksi": 1.06,
+     "rakipler": [
+      [
+       "Egs Derma Delete",
+       6
+      ],
+      [
+       "Bioderma",
+       6
+      ],
+      [
+       "Babyton",
+       5
+      ],
+      [
+       "Mustela",
+       4
+      ],
+      [
+       "Hasasin Ilac",
+       4
+      ],
+      [
+       "Bio Baby",
+       3
+      ]
+     ],
+     "bayer_markalari": [
+      [
+       "Bepanthol",
+       9
+      ]
+     ]
+    }
+   },
+   "vitrin": {
+    "adet": 12,
+    "markalar": [
+     [
+      "Naturaren",
+      12
+     ]
+    ],
+    "bayer_adet": 0
+   }
+  },
+  "C Vitamini": {
+   "toplam": 179,
+   "bayer": 24,
+   "raf_payi": 13.4,
+   "bulunurluk": true,
+   "goz_hizasinda": 8,
+   "en_iyi_sira": 2,
+   "bayer_medyan": 694.44,
+   "kategori_medyan": 431.1,
+   "fiyat_endeksi": 1.61,
+   "rakipler": [
+    [
+     "Youplus",
+     15
+    ],
+    [
+     "Nutraxin",
+     13
+    ],
+    [
+     "Solgar",
+     10
+    ],
+    [
+     "Ocean",
+     9
+    ],
+    [
+     "Dynavit",
+     8
+    ],
+    [
+     "The Purest Solutions",
+     7
+    ]
+   ],
+   "bayer_markalari": [
+    [
+     "Redoxon",
+     23
+    ],
+    [
+     "Supradyn",
+     1
+    ]
+   ],
+   "tip": "rekabete_acik",
+   "tum_dahil": {
+    "toplam": 247,
+    "bayer": 24,
+    "raf_payi": 9.7,
+    "bulunurluk": true,
+    "goz_hizasinda": 8,
+    "en_iyi_sira": 2,
+    "bayer_medyan": 694.44,
+    "kategori_medyan": 490.5,
+    "fiyat_endeksi": 1.42,
+    "rakipler": [
+     [
+      "Nivea",
+      30
+     ],
+     [
+      "Dr Umit Aktas",
+      26
+     ],
+     [
+      "Youplus",
+      15
+     ],
+     [
+      "Nutraxin",
+      13
+     ],
+     [
+      "Pharmaton",
+      12
+     ],
+     [
+      "Solgar",
+      10
+     ]
+    ],
+    "bayer_markalari": [
+     [
+      "Redoxon",
+      23
+     ],
+     [
+      "Supradyn",
+      1
+     ]
+    ]
+   },
+   "kanallar": {
+    "n11": {
+     "toplam": 40,
+     "bayer": 6,
+     "raf_payi": 15.0,
+     "bulunurluk": true,
+     "goz_hizasinda": 4,
+     "en_iyi_sira": 3,
+     "bayer_medyan": 622.03,
+     "kategori_medyan": 507.86,
+     "fiyat_endeksi": 1.22,
+     "rakipler": [
+      [
+       "Nutraxin",
+       6
+      ],
+      [
+       "Solgar",
+       6
+      ],
+      [
+       "Youplus",
+       6
+      ],
+      [
+       "Vitrex",
+       1
+      ],
+      [
+       "VeNatura",
+       1
+      ],
+      [
+       "Erbatab",
+       1
+      ]
+     ],
+     "bayer_markalari": [
+      [
+       "Redoxon",
+       6
+      ]
+     ]
+    },
+    "trendyol": {
+     "toplam": 139,
+     "bayer": 18,
+     "raf_payi": 12.9,
+     "bulunurluk": true,
+     "goz_hizasinda": 4,
+     "en_iyi_sira": 2,
+     "bayer_medyan": 855.04,
+     "kategori_medyan": 405.07,
+     "fiyat_endeksi": 2.11,
+     "rakipler": [
+      [
+       "Ocean",
+       9
+      ],
+      [
+       "Youplus",
+       9
+      ],
+      [
+       "The Purest Solutions",
+       7
+      ],
+      [
+       "Nutraxin",
+       7
+      ],
+      [
+       "Dynavit",
+       7
+      ],
+      [
+       "The Ordinary",
+       5
+      ]
+     ],
+     "bayer_markalari": [
+      [
+       "Redoxon",
+       17
+      ],
+      [
+       "Supradyn",
+       1
+      ]
+     ]
+    }
+   },
+   "aramalar": {
+    "c vitamini": {
+     "toplam": 86,
+     "bayer": 1,
+     "raf_payi": 1.2,
+     "bulunurluk": true,
+     "goz_hizasinda": 0,
+     "en_iyi_sira": 16,
+     "bayer_medyan": 694.44,
+     "kategori_medyan": 403.73,
+     "fiyat_endeksi": 1.72,
+     "rakipler": [
+      [
+       "Solgar",
+       9
+      ],
+      [
+       "Nutraxin",
+       8
+      ],
+      [
+       "The Purest Solutions",
+       7
+      ],
+      [
+       "Ocean",
+       6
+      ],
+      [
+       "The Ordinary",
+       5
+      ],
+      [
+       "The Ceel",
+       4
+      ]
+     ],
+     "bayer_markalari": [
+      [
+       "Redoxon",
+       1
+      ]
+     ]
+    },
+    "vitamin c efervesan": {
+     "toplam": 93,
+     "bayer": 23,
+     "raf_payi": 24.7,
+     "bulunurluk": true,
+     "goz_hizasinda": 8,
+     "en_iyi_sira": 2,
+     "bayer_medyan": 694.44,
+     "kategori_medyan": 433.71,
+     "fiyat_endeksi": 1.6,
+     "rakipler": [
+      [
+       "Youplus",
+       13
+      ],
+      [
+       "Dynavit",
+       7
+      ],
+      [
+       "Nutraxin",
+       5
+      ],
+      [
+       "Sambucol",
+       4
+      ],
+      [
+       "Miraderm",
+       3
+      ],
+      [
+       "Flava",
+       3
+      ]
+     ],
+     "bayer_markalari": [
+      [
+       "Redoxon",
+       22
+      ],
+      [
+       "Supradyn",
+       1
+      ]
+     ]
+    }
+   },
+   "vitrin": {
+    "adet": 68,
+    "markalar": [
+     [
+      "Nivea",
+      30
+     ],
+     [
+      "Dr Umit Aktas",
+      26
+     ],
+     [
+      "Pharmaton",
+      12
+     ]
+    ],
+    "bayer_adet": 0
+   }
+  },
+  "Multivitamin": {
+   "toplam": 173,
+   "bayer": 9,
+   "raf_payi": 5.2,
+   "bulunurluk": true,
+   "goz_hizasinda": 0,
+   "en_iyi_sira": 17,
+   "bayer_medyan": 474.25,
+   "kategori_medyan": 543.44,
+   "fiyat_endeksi": 0.87,
+   "rakipler": [
+    [
+     "Nutraxin",
+     34
+    ],
+    [
+     "Pharmaton",
+     12
+    ],
+    [
+     "Ocean",
+     9
+    ],
+    [
+     "Erbatab",
+     8
+    ],
+    [
+     "Dynavit",
+     7
+    ],
+    [
+     "Natures Supreme",
+     6
+    ]
+   ],
+   "bayer_markalari": [
+    [
+     "Supradyn",
+     8
+    ],
+    [
+     "Redoxon",
+     1
+    ]
+   ],
+   "tip": "rekabete_acik",
+   "tum_dahil": {
+    "toplam": 267,
+    "bayer": 9,
+    "raf_payi": 3.4,
+    "bulunurluk": true,
+    "goz_hizasinda": 0,
+    "en_iyi_sira": 17,
+    "bayer_medyan": 474.25,
+    "kategori_medyan": 577.37,
+    "fiyat_endeksi": 0.82,
+    "rakipler": [
+     [
+      "Nutraxin",
+      34
+     ],
+     [
+      "Dr Umit Aktas",
+      26
+     ],
+     [
+      "Bork Swiss Natural",
+      22
+     ],
+     [
+      "Purevits",
+      17
+     ],
+     [
+      "Erbatab",
+      14
+     ],
+     [
+      "Pharmaton",
+      12
+     ]
+    ],
+    "bayer_markalari": [
+     [
+      "Supradyn",
+      8
+     ],
+     [
+      "Redoxon",
+      1
+     ]
+    ]
+   },
+   "kanallar": {
+    "n11": {
+     "toplam": 40,
+     "bayer": 1,
+     "raf_payi": 2.5,
+     "bulunurluk": true,
+     "goz_hizasinda": 0,
+     "en_iyi_sira": 18,
+     "bayer_medyan": 455.7,
+     "kategori_medyan": 552.16,
+     "fiyat_endeksi": 0.83,
+     "rakipler": [
+      [
+       "Nutraxin",
+       13
+      ],
+      [
+       "Pharmaton",
+       4
+      ],
+      [
+       "Nature's Supreme",
+       3
+      ],
+      [
+       "Kiperin",
+       3
+      ],
+      [
+       "Ocean",
+       2
+      ],
+      [
+       "Resvega",
+       1
+      ]
+     ],
+     "bayer_markalari": [
+      [
+       "Supradyn",
+       1
+      ]
+     ]
+    },
+    "trendyol": {
+     "toplam": 133,
+     "bayer": 8,
+     "raf_payi": 6.0,
+     "bulunurluk": true,
+     "goz_hizasinda": 0,
+     "en_iyi_sira": 17,
+     "bayer_medyan": 492.8,
+     "kategori_medyan": 543.44,
+     "fiyat_endeksi": 0.91,
+     "rakipler": [
+      [
+       "Nutraxin",
+       21
+      ],
+      [
+       "Pharmaton",
+       8
+      ],
+      [
+       "Dynavit",
+       7
+      ],
+      [
+       "Ocean",
+       7
+      ],
+      [
+       "Erbatab",
+       7
+      ],
+      [
+       "Natures Supreme",
+       6
+      ]
+     ],
+     "bayer_markalari": [
+      [
+       "Supradyn",
+       7
+      ],
+      [
+       "Redoxon",
+       1
+      ]
+     ]
+    }
+   },
+   "aramalar": {
+    "multivitamin": {
+     "toplam": 88,
+     "bayer": 6,
+     "raf_payi": 6.8,
+     "bulunurluk": true,
+     "goz_hizasinda": 0,
+     "en_iyi_sira": 17,
+     "bayer_medyan": 455.7,
+     "kategori_medyan": 486.68,
+     "fiyat_endeksi": 0.94,
+     "rakipler": [
+      [
+       "Nutraxin",
+       13
+      ],
+      [
+       "Ocean",
+       8
+      ],
+      [
+       "Erbatab",
+       7
+      ],
+      [
+       "Natures Supreme",
+       6
+      ],
+      [
+       "Pharmaton",
+       5
+      ],
+      [
+       "Nature's Supreme",
+       3
+      ]
+     ],
+     "bayer_markalari": [
+      [
+       "Supradyn",
+       5
+      ],
+      [
+       "Redoxon",
+       1
+      ]
+     ]
+    },
+    "multivitamin mineral": {
+     "toplam": 85,
+     "bayer": 3,
+     "raf_payi": 3.5,
+     "bulunurluk": true,
+     "goz_hizasinda": 0,
+     "en_iyi_sira": 25,
+     "bayer_medyan": 492.8,
+     "kategori_medyan": 664.47,
+     "fiyat_endeksi": 0.74,
+     "rakipler": [
+      [
+       "Nutraxin",
+       21
+      ],
+      [
+       "Pharmaton",
+       7
+      ],
+      [
+       "Dynavit",
+       4
+      ],
+      [
+       "Kiperin",
+       3
+      ],
+      [
+       "Anocin",
+       3
+      ],
+      [
+       "Herbina",
+       3
+      ]
+     ],
+     "bayer_markalari": [
+      [
+       "Supradyn",
+       3
+      ]
+     ]
+    }
+   },
+   "vitrin": {
+    "adet": 94,
+    "markalar": [
+     [
+      "Dr Umit Aktas",
+      26
+     ],
+     [
+      "Bork Swiss Natural",
+      22
+     ],
+     [
+      "Purevits",
+      17
+     ],
+     [
+      "Erbatab",
+      6
+     ],
+     [
+      "Unien Pharma",
+      5
+     ]
+    ],
+    "bayer_adet": 0
+   }
+  },
+  "Cocuk Vitamini": {
+   "toplam": 180,
+   "bayer": 10,
+   "raf_payi": 5.6,
+   "bulunurluk": true,
+   "goz_hizasinda": 3,
+   "en_iyi_sira": 1,
+   "bayer_medyan": 455.7,
+   "kategori_medyan": 503.6,
+   "fiyat_endeksi": 0.9,
+   "rakipler": [
+    [
+     "Ocean",
+     22
+    ],
+    [
+     "Erbatab",
+     15
+    ],
+    [
+     "Atavit",
+     14
+    ],
+    [
+     "Argivit",
+     8
+    ],
+    [
+     "Dynavit",
+     7
+    ],
+    [
+     "Sorvagen",
+     7
+    ]
+   ],
+   "bayer_markalari": [
+    [
+     "Redoxon",
+     6
+    ],
+    [
+     "Supradyn",
+     4
+    ]
+   ],
+   "tip": "rekabete_acik",
+   "tum_dahil": {
+    "toplam": 194,
+    "bayer": 10,
+    "raf_payi": 5.2,
+    "bulunurluk": true,
+    "goz_hizasinda": 3,
+    "en_iyi_sira": 1,
+    "bayer_medyan": 455.7,
+    "kategori_medyan": 503.6,
+    "fiyat_endeksi": 0.9,
+    "rakipler": [
+     [
+      "Ocean",
+      22
+     ],
+     [
+      "Erbatab",
+      15
+     ],
+     [
+      "Atavit",
+      14
+     ],
+     [
+      "Gummylab",
+      10
+     ],
+     [
+      "Voop",
+      9
+     ],
+     [
+      "Argivit",
+      8
+     ]
+    ],
+    "bayer_markalari": [
+     [
+      "Redoxon",
+      6
+     ],
+     [
+      "Supradyn",
+      4
+     ]
+    ]
+   },
+   "kanallar": {
+    "n11": {
+     "toplam": 41,
+     "bayer": 4,
+     "raf_payi": 9.8,
+     "bulunurluk": true,
+     "goz_hizasinda": 2,
+     "en_iyi_sira": 2,
+     "bayer_medyan": 537.03,
+     "kategori_medyan": 518.47,
+     "fiyat_endeksi": 1.04,
+     "rakipler": [
+      [
+       "Atavit",
+       6
+      ],
+      [
+       "Erbatab",
+       4
+      ],
+      [
+       "Ocean",
+       4
+      ],
+      [
+       "Sambucol",
+       3
+      ],
+      [
+       "Nutraxin",
+       3
+      ],
+      [
+       "Walker's Vitamins",
+       3
+      ]
+     ],
+     "bayer_markalari": [
+      [
+       "Supradyn",
+       2
+      ],
+      [
+       "Redoxon",
+       2
+      ]
+     ]
+    },
+    "trendyol": {
+     "toplam": 139,
+     "bayer": 6,
+     "raf_payi": 4.3,
+     "bulunurluk": true,
+     "goz_hizasinda": 1,
+     "en_iyi_sira": 1,
+     "bayer_medyan": 433.71,
+     "kategori_medyan": 499.9,
+     "fiyat_endeksi": 0.87,
+     "rakipler": [
+      [
+       "Ocean",
+       18
+      ],
+      [
+       "Erbatab",
+       11
+      ],
+      [
+       "Argivit",
+       8
+      ],
+      [
+       "Atavit",
+       8
+      ],
+      [
+       "Dynavit",
+       7
+      ],
+      [
+       "Sorvagen",
+       7
+      ]
+     ],
+     "bayer_markalari": [
+      [
+       "Redoxon",
+       4
+      ],
+      [
+       "Supradyn",
+       2
+      ]
+     ]
+    }
+   },
+   "aramalar": {
+    "çocuk vitamini": {
+     "toplam": 90,
+     "bayer": 6,
+     "raf_payi": 6.7,
+     "bulunurluk": true,
+     "goz_hizasinda": 1,
+     "en_iyi_sira": 8,
+     "bayer_medyan": 537.03,
+     "kategori_medyan": 499.9,
+     "fiyat_endeksi": 1.07,
+     "rakipler": [
+      [
+       "Ocean",
+       13
+      ],
+      [
+       "Erbatab",
+       9
+      ],
+      [
+       "Atavit",
+       5
+      ],
+      [
+       "Sambucol",
+       4
+      ],
+      [
+       "Argivit",
+       4
+      ],
+      [
+       "Dynavit",
+       3
+      ]
+     ],
+     "bayer_markalari": [
+      [
+       "Redoxon",
+       4
+      ],
+      [
+       "Supradyn",
+       2
+      ]
+     ]
+    },
+    "çocuk multivitamin": {
+     "toplam": 90,
+     "bayer": 4,
+     "raf_payi": 4.4,
+     "bulunurluk": true,
+     "goz_hizasinda": 2,
+     "en_iyi_sira": 1,
+     "bayer_medyan": 444.7,
+     "kategori_medyan": 540.94,
+     "fiyat_endeksi": 0.82,
+     "rakipler": [
+      [
+       "Ocean",
+       9
+      ],
+      [
+       "Atavit",
+       9
+      ],
+      [
+       "Erbatab",
+       6
+      ],
+      [
+       "Sorvagen",
+       5
+      ],
+      [
+       "Nutraxin",
+       4
+      ],
+      [
+       "Dynavit",
+       4
+      ]
+     ],
+     "bayer_markalari": [
+      [
+       "Supradyn",
+       2
+      ],
+      [
+       "Redoxon",
+       2
+      ]
+     ]
+    }
+   },
+   "vitrin": {
+    "adet": 14,
+    "markalar": [
+     [
+      "Gummylab",
+      10
+     ],
+     [
+      "Voop",
+      4
+     ]
+    ],
+    "bayer_adet": 0
+   }
+  },
+  "Sac Sagligi": {
+   "toplam": 170,
+   "bayer": 0,
+   "raf_payi": 0.0,
+   "bulunurluk": false,
+   "goz_hizasinda": 0,
+   "en_iyi_sira": null,
+   "bayer_medyan": null,
+   "kategori_medyan": 478.6,
+   "fiyat_endeksi": null,
+   "rakipler": [
+    [
+     "Nutraxin",
+     12
+    ],
+    [
+     "Bioxcin",
+     8
+    ],
+    [
+     "The Ceel",
+     8
+    ],
+    [
+     "Eeose",
+     7
+    ],
+    [
+     "Vita Ceel",
+     6
+    ],
+    [
+     "Solgar",
+     6
+    ]
+   ],
+   "bayer_markalari": [],
+   "tip": "rekabete_acik",
+   "tum_dahil": {
+    "toplam": 228,
+    "bayer": 0,
+    "raf_payi": 0.0,
+    "bulunurluk": false,
+    "goz_hizasinda": 0,
+    "en_iyi_sira": null,
+    "bayer_medyan": null,
+    "kategori_medyan": 499.9,
+    "fiyat_endeksi": null,
+    "rakipler": [
+     [
+      "Dr Umit Aktas",
+      28
+     ],
+     [
+      "Vagues Premium Care",
+      14
+     ],
+     [
+      "Nutraxin",
+      12
+     ],
+     [
+      "Pharmaton",
+      12
+     ],
+     [
+      "Bioxcin",
+      8
+     ],
+     [
+      "The Ceel",
+      8
+     ]
+    ],
+    "bayer_markalari": []
+   },
+   "kanallar": {
+    "n11": {
+     "toplam": 40,
+     "bayer": 0,
+     "raf_payi": 0.0,
+     "bulunurluk": false,
+     "goz_hizasinda": 0,
+     "en_iyi_sira": null,
+     "bayer_medyan": null,
+     "kategori_medyan": 574.6,
+     "fiyat_endeksi": null,
+     "rakipler": [
+      [
+       "Eeose",
+       7
+      ],
+      [
+       "Bioxcin",
+       3
+      ],
+      [
+       "Nutraxin",
+       3
+      ],
+      [
+       "Byopecia",
+       2
+      ],
+      [
+       "Dp Daily Perfection",
+       2
+      ],
+      [
+       "OGX",
+       2
+      ]
+     ],
+     "bayer_markalari": []
+    },
+    "trendyol": {
+     "toplam": 130,
+     "bayer": 0,
+     "raf_payi": 0.0,
+     "bulunurluk": false,
+     "goz_hizasinda": 0,
+     "en_iyi_sira": null,
+     "bayer_medyan": null,
+     "kategori_medyan": 441.75,
+     "fiyat_endeksi": null,
+     "rakipler": [
+      [
+       "Nutraxin",
+       9
+      ],
+      [
+       "The Ceel",
+       7
+      ],
+      [
+       "Vita Ceel",
+       6
+      ],
+      [
+       "Hc Care",
+       5
+      ],
+      [
+       "Bioxcin",
+       5
+      ],
+      [
+       "Quality Life",
+       5
+      ]
+     ],
+     "bayer_markalari": []
+    }
+   },
+   "aramalar": {
+    "saç dökülmesi vitamini": {
+     "toplam": 83,
+     "bayer": 0,
+     "raf_payi": 0.0,
+     "bulunurluk": false,
+     "goz_hizasinda": 0,
+     "en_iyi_sira": null,
+     "bayer_medyan": null,
+     "kategori_medyan": 540.6,
+     "fiyat_endeksi": null,
+     "rakipler": [
+      [
+       "Eeose",
+       7
+      ],
+      [
+       "The Ceel",
+       6
+      ],
+      [
+       "Nutraxin",
+       4
+      ],
+      [
+       "Vita Ceel",
+       4
+      ],
+      [
+       "Hc Care",
+       3
+      ],
+      [
+       "Bioxcin",
+       3
+      ]
+     ],
+     "bayer_markalari": []
+    },
+    "biotin": {
+     "toplam": 87,
+     "bayer": 0,
+     "raf_payi": 0.0,
+     "bulunurluk": false,
+     "goz_hizasinda": 0,
+     "en_iyi_sira": null,
+     "bayer_medyan": null,
+     "kategori_medyan": 441.75,
+     "fiyat_endeksi": null,
+     "rakipler": [
+      [
+       "Nutraxin",
+       8
+      ],
+      [
+       "Urban Care",
+       6
+      ],
+      [
+       "Bioxcin",
+       5
+      ],
+      [
+       "Solgar",
+       5
+      ],
+      [
+       "Erbatab",
+       3
+      ],
+      [
+       "Dynavit",
+       3
+      ]
+     ],
+     "bayer_markalari": []
+    }
+   },
+   "vitrin": {
+    "adet": 58,
+    "markalar": [
+     [
+      "Dr Umit Aktas",
+      26
+     ],
+     [
+      "Vagues Premium Care",
+      13
+     ],
+     [
+      "Pharmaton",
+      12
+     ],
+     [
+      "Vitaceel",
+      4
+     ],
+     [
+      "Embeauty",
+      3
+     ]
+    ],
+    "bayer_adet": 0
+   }
+  },
+  "Hamilelik": {
+   "toplam": 131,
+   "bayer": 0,
+   "raf_payi": 0.0,
+   "bulunurluk": false,
+   "goz_hizasinda": 0,
+   "en_iyi_sira": null,
+   "bayer_medyan": null,
+   "kategori_medyan": 469.6,
+   "fiyat_endeksi": null,
+   "rakipler": [
+    [
+     "Nutraxin",
+     13
+    ],
+    [
+     "Erbatab",
+     9
+    ],
+    [
+     "Ocean",
+     6
+    ],
+    [
+     "Supravet",
+     5
+    ],
+    [
+     "Melamoon",
+     5
+    ],
+    [
+     "New Life",
+     4
+    ]
+   ],
+   "bayer_markalari": [],
+   "tip": "mevzuat_kapali",
+   "tum_dahil": {
+    "toplam": 234,
+    "bayer": 30,
+    "raf_payi": 12.8,
+    "bulunurluk": true,
+    "goz_hizasinda": 0,
+    "en_iyi_sira": 54,
+    "bayer_medyan": null,
+    "kategori_medyan": 572.44,
+    "fiyat_endeksi": null,
+    "rakipler": [
+     [
+      "Dr Umit Aktas",
+      52
+     ],
+     [
+      "Purevits",
+      17
+     ],
+     [
+      "Nutraxin",
+      13
+     ],
+     [
+      "Erbatab",
+      9
+     ],
+     [
+      "Ocean",
+      6
+     ],
+     [
+      "Supravet",
+      5
+     ]
+    ],
+    "bayer_markalari": [
+     [
+      "Supradyn",
+      30
+     ]
+    ]
+   },
+   "kanallar": {
+    "n11": {
+     "toplam": 28,
+     "bayer": 0,
+     "raf_payi": 0.0,
+     "bulunurluk": false,
+     "goz_hizasinda": 0,
+     "en_iyi_sira": null,
+     "bayer_medyan": null,
+     "kategori_medyan": 499.81,
+     "fiyat_endeksi": null,
+     "rakipler": [
+      [
+       "Supravet",
+       5
+      ],
+      [
+       "Nutraxin",
+       4
+      ],
+      [
+       "Melamoon",
+       2
+      ],
+      [
+       "VeNatura",
+       2
+      ],
+      [
+       "Vetdeluxe",
+       1
+      ],
+      [
+       "Erbatab",
+       1
+      ]
+     ],
+     "bayer_markalari": []
+    },
+    "trendyol": {
+     "toplam": 103,
+     "bayer": 0,
+     "raf_payi": 0.0,
+     "bulunurluk": false,
+     "goz_hizasinda": 0,
+     "en_iyi_sira": null,
+     "bayer_medyan": null,
+     "kategori_medyan": 469.3,
+     "fiyat_endeksi": null,
+     "rakipler": [
+      [
+       "Nutraxin",
+       9
+      ],
+      [
+       "Erbatab",
+       8
+      ],
+      [
+       "Ocean",
+       5
+      ],
+      [
+       "Solgar",
+       4
+      ],
+      [
+       "Prodoctor",
+       3
+      ],
+      [
+       "Fitrina",
+       3
+      ]
+     ],
+     "bayer_markalari": []
+    }
+   },
+   "aramalar": {
+    "hamile vitamini": {
+     "toplam": 43,
+     "bayer": 0,
+     "raf_payi": 0.0,
+     "bulunurluk": false,
+     "goz_hizasinda": 0,
+     "en_iyi_sira": null,
+     "bayer_medyan": null,
+     "kategori_medyan": 432.4,
+     "fiyat_endeksi": null,
+     "rakipler": [
+      [
+       "Supravet",
+       5
+      ],
+      [
+       "Erbatab",
+       4
+      ],
+      [
+       "Prodoctor",
+       3
+      ],
+      [
+       "Nutraxin",
+       3
+      ],
+      [
+       "Ocean",
+       2
+      ],
+      [
+       "Vetdeluxe",
+       1
+      ]
+     ],
+     "bayer_markalari": []
+    },
+    "folik asit": {
+     "toplam": 88,
+     "bayer": 0,
+     "raf_payi": 0.0,
+     "bulunurluk": false,
+     "goz_hizasinda": 0,
+     "en_iyi_sira": null,
+     "bayer_medyan": null,
+     "kategori_medyan": 497.0,
+     "fiyat_endeksi": null,
+     "rakipler": [
+      [
+       "Nutraxin",
+       10
+      ],
+      [
+       "Erbatab",
+       5
+      ],
+      [
+       "Melamoon",
+       4
+      ],
+      [
+       "Ocean",
+       4
+      ],
+      [
+       "Solgar",
+       4
+      ],
+      [
+       "New Life",
+       3
+      ]
+     ],
+     "bayer_markalari": []
+    }
+   },
+   "vitrin": {
+    "adet": 103,
+    "markalar": [
+     [
+      "Dr Umit Aktas",
+      52
+     ],
+     [
+      "Supradyn",
+      30
+     ],
+     [
+      "Purevits",
+      17
+     ],
+     [
+      "Dna Nutrition",
+      4
+     ]
+    ],
+    "bayer_adet": 30
+   }
+  },
+  "Kadin Sagligi": {
+   "toplam": 20,
+   "bayer": 0,
+   "raf_payi": 0.0,
+   "bulunurluk": false,
+   "goz_hizasinda": 0,
+   "en_iyi_sira": null,
+   "bayer_medyan": null,
+   "kategori_medyan": 1103.86,
+   "fiyat_endeksi": null,
+   "rakipler": [
+    [
+     "Artgift",
+     4
+    ],
+    [
+     "Nobel",
+     3
+    ],
+    [
+     "Asmi Shoes",
+     2
+    ],
+    [
+     "Art Deco",
+     1
+    ],
+    [
+     "Demykomed",
+     1
+    ],
+    [
+     "D'Addario",
+     1
+    ]
+   ],
+   "bayer_markalari": [],
+   "tip": "mevzuat_kapali",
+   "tum_dahil": {
+    "toplam": 20,
+    "bayer": 0,
+    "raf_payi": 0.0,
+    "bulunurluk": false,
+    "goz_hizasinda": 0,
+    "en_iyi_sira": null,
+    "bayer_medyan": null,
+    "kategori_medyan": 1103.86,
+    "fiyat_endeksi": null,
+    "rakipler": [
+     [
+      "Artgift",
+      4
+     ],
+     [
+      "Nobel",
+      3
+     ],
+     [
+      "Asmi Shoes",
+      2
+     ],
+     [
+      "Art Deco",
+      1
+     ],
+     [
+      "Demykomed",
+      1
+     ],
+     [
+      "D'Addario",
+      1
+     ]
+    ],
+    "bayer_markalari": []
+   },
+   "kanallar": {
+    "n11": {
+     "toplam": 20,
+     "bayer": 0,
+     "raf_payi": 0.0,
+     "bulunurluk": false,
+     "goz_hizasinda": 0,
+     "en_iyi_sira": null,
+     "bayer_medyan": null,
+     "kategori_medyan": 1103.86,
+     "fiyat_endeksi": null,
+     "rakipler": [
+      [
+       "Artgift",
+       4
+      ],
+      [
+       "Nobel",
+       3
+      ],
+      [
+       "Asmi Shoes",
+       2
+      ],
+      [
+       "Art Deco",
+       1
+      ],
+      [
+       "Demykomed",
+       1
+      ],
+      [
+       "D'Addario",
+       1
+      ]
+     ],
+     "bayer_markalari": []
+    }
+   },
+   "aramalar": {
+    "mantar kremi": {
+     "toplam": 20,
+     "bayer": 0,
+     "raf_payi": 0.0,
+     "bulunurluk": false,
+     "goz_hizasinda": 0,
+     "en_iyi_sira": null,
+     "bayer_medyan": null,
+     "kategori_medyan": 1103.86,
+     "fiyat_endeksi": null,
+     "rakipler": [
+      [
+       "Artgift",
+       4
+      ],
+      [
+       "Nobel",
+       3
+      ],
+      [
+       "Asmi Shoes",
+       2
+      ],
+      [
+       "Art Deco",
+       1
+      ],
+      [
+       "Demykomed",
+       1
+      ],
+      [
+       "D'Addario",
+       1
+      ]
+     ],
+     "bayer_markalari": []
+    }
+   },
+   "vitrin": {
+    "adet": 0,
+    "markalar": [],
+    "bayer_adet": 0
+   }
+  },
+  "Agri Kesici": {
+   "toplam": 14,
+   "bayer": 0,
+   "raf_payi": 0.0,
+   "bulunurluk": false,
+   "goz_hizasinda": 0,
+   "en_iyi_sira": null,
+   "bayer_medyan": null,
+   "kategori_medyan": 586.2,
+   "fiyat_endeksi": null,
+   "rakipler": [
+    [
+     "İndigo Kitap",
+     2
+    ],
+    [
+     "Çınar Yayınları",
+     1
+    ],
+    [
+     "Xmlbayiciniz",
+     1
+    ],
+    [
+     "Synticaret",
+     1
+    ],
+    [
+     "Bezos",
+     1
+    ],
+    [
+     "Retro Collection",
+     1
+    ]
+   ],
+   "bayer_markalari": [],
+   "tip": "mevzuat_kapali",
+   "tum_dahil": {
+    "toplam": 14,
+    "bayer": 0,
+    "raf_payi": 0.0,
+    "bulunurluk": false,
+    "goz_hizasinda": 0,
+    "en_iyi_sira": null,
+    "bayer_medyan": null,
+    "kategori_medyan": 586.2,
+    "fiyat_endeksi": null,
+    "rakipler": [
+     [
+      "İndigo Kitap",
+      2
+     ],
+     [
+      "Çınar Yayınları",
+      1
+     ],
+     [
+      "Xmlbayiciniz",
+      1
+     ],
+     [
+      "Synticaret",
+      1
+     ],
+     [
+      "Bezos",
+      1
+     ],
+     [
+      "Retro Collection",
+      1
+     ]
+    ],
+    "bayer_markalari": []
+   },
+   "kanallar": {
+    "n11": {
+     "toplam": 14,
+     "bayer": 0,
+     "raf_payi": 0.0,
+     "bulunurluk": false,
+     "goz_hizasinda": 0,
+     "en_iyi_sira": null,
+     "bayer_medyan": null,
+     "kategori_medyan": 586.2,
+     "fiyat_endeksi": null,
+     "rakipler": [
+      [
+       "İndigo Kitap",
+       2
+      ],
+      [
+       "Çınar Yayınları",
+       1
+      ],
+      [
+       "Xmlbayiciniz",
+       1
+      ],
+      [
+       "Synticaret",
+       1
+      ],
+      [
+       "Bezos",
+       1
+      ],
+      [
+       "Retro Collection",
+       1
+      ]
+     ],
+     "bayer_markalari": []
+    }
+   },
+   "aramalar": {
+    "ağrı kesici": {
+     "toplam": 13,
+     "bayer": 0,
+     "raf_payi": 0.0,
+     "bulunurluk": false,
+     "goz_hizasinda": 0,
+     "en_iyi_sira": null,
+     "bayer_medyan": null,
+     "kategori_medyan": 834.0,
+     "fiyat_endeksi": null,
+     "rakipler": [
+      [
+       "İndigo Kitap",
+       2
+      ],
+      [
+       "Çınar Yayınları",
+       1
+      ],
+      [
+       "Xmlbayiciniz",
+       1
+      ],
+      [
+       "Synticaret",
+       1
+      ],
+      [
+       "Bezos",
+       1
+      ]
+     ],
+     "bayer_markalari": []
+    },
+    "baş ağrısı ilacı": {
+     "toplam": 1,
+     "bayer": 0,
+     "raf_payi": 0.0,
+     "bulunurluk": false,
+     "goz_hizasinda": 0,
+     "en_iyi_sira": null,
+     "bayer_medyan": null,
+     "kategori_medyan": 244.75,
+     "fiyat_endeksi": null,
+     "rakipler": [
+      [
+       "Retro Collection",
+       1
+      ]
+     ],
+     "bayer_markalari": []
+    }
+   },
+   "vitrin": {
+    "adet": 0,
+    "markalar": [],
+    "bayer_adet": 0
+   }
+  },
+  "Sindirim": {
+   "toplam": 21,
+   "bayer": 0,
+   "raf_payi": 0.0,
+   "bulunurluk": false,
+   "goz_hizasinda": 0,
+   "en_iyi_sira": null,
+   "bayer_medyan": null,
+   "kategori_medyan": 949.99,
+   "fiyat_endeksi": null,
+   "rakipler": [
+    [
+     "Mira Home",
+     4
+    ],
+    [
+     "Motek",
+     3
+    ],
+    [
+     "Dr. Anımal",
+     1
+    ],
+    [
+     "Modalife",
+     1
+    ],
+    [
+     "Artgift",
+     1
+    ],
+    [
+     "Bhomesconcept",
+     1
+    ]
+   ],
+   "bayer_markalari": [],
+   "tip": "mevzuat_kapali",
+   "tum_dahil": {
+    "toplam": 21,
+    "bayer": 0,
+    "raf_payi": 0.0,
+    "bulunurluk": false,
+    "goz_hizasinda": 0,
+    "en_iyi_sira": null,
+    "bayer_medyan": null,
+    "kategori_medyan": 949.99,
+    "fiyat_endeksi": null,
+    "rakipler": [
+     [
+      "Mira Home",
+      4
+     ],
+     [
+      "Motek",
+      3
+     ],
+     [
+      "Dr. Anımal",
+      1
+     ],
+     [
+      "Modalife",
+      1
+     ],
+     [
+      "Artgift",
+      1
+     ],
+     [
+      "Bhomesconcept",
+      1
+     ]
+    ],
+    "bayer_markalari": []
+   },
+   "kanallar": {
+    "n11": {
+     "toplam": 21,
+     "bayer": 0,
+     "raf_payi": 0.0,
+     "bulunurluk": false,
+     "goz_hizasinda": 0,
+     "en_iyi_sira": null,
+     "bayer_medyan": null,
+     "kategori_medyan": 949.99,
+     "fiyat_endeksi": null,
+     "rakipler": [
+      [
+       "Mira Home",
+       4
+      ],
+      [
+       "Motek",
+       3
+      ],
+      [
+       "Dr. Anımal",
+       1
+      ],
+      [
+       "Modalife",
+       1
+      ],
+      [
+       "Artgift",
+       1
+      ],
+      [
+       "Bhomesconcept",
+       1
+      ]
+     ],
+     "bayer_markalari": []
+    }
+   },
+   "aramalar": {
+    "mide yanması": {
+     "toplam": 1,
+     "bayer": 0,
+     "raf_payi": 0.0,
+     "bulunurluk": false,
+     "goz_hizasinda": 0,
+     "en_iyi_sira": null,
+     "bayer_medyan": null,
+     "kategori_medyan": 1578.0,
+     "fiyat_endeksi": null,
+     "rakipler": [
+      [
+       "Dr. Anımal",
+       1
+      ]
+     ],
+     "bayer_markalari": []
+    },
+    "antasit": {
+     "toplam": 20,
+     "bayer": 0,
+     "raf_payi": 0.0,
+     "bulunurluk": false,
+     "goz_hizasinda": 0,
+     "en_iyi_sira": null,
+     "bayer_medyan": null,
+     "kategori_medyan": 891.44,
+     "fiyat_endeksi": null,
+     "rakipler": [
+      [
+       "Mira Home",
+       4
+      ],
+      [
+       "Motek",
+       3
+      ],
+      [
+       "Modalife",
+       1
+      ],
+      [
+       "Artgift",
+       1
+      ],
+      [
+       "Bhomesconcept",
+       1
+      ],
+      [
+       "Cigit",
+       1
+      ]
+     ],
+     "bayer_markalari": []
+    }
+   },
+   "vitrin": {
+    "adet": 0,
+    "markalar": [],
+    "bayer_adet": 0
+   }
+  }
+ },
+ "ozet": {
+  "kategori_sayisi": 8,
+  "toplam_urun": 1576,
+  "ortalama_raf_payi": 8.2,
+  "sifir_kategoriler": [
+   "Sac Sagligi"
+  ],
+  "goz_hizasi_yok": [
+   "Multivitamin"
+  ]
+ }
+}

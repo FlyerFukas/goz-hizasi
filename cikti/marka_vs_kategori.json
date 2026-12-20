@@ -1,0 +1,59 @@
+[
+ {
+  "marka": "Priorin",
+  "marka_arama": "priorin",
+  "marka_bulunan": 18,
+  "marka_toplam": 19,
+  "kategoriler": [
+   {
+    "arama": "saç dökülmesi vitamini",
+    "bulunan": 0,
+    "toplam": 63
+   },
+   {
+    "arama": "biotin",
+    "bulunan": 0,
+    "toplam": 67
+   }
+  ]
+ },
+ {
+  "marka": "Redoxon",
+  "marka_arama": "redoxon",
+  "marka_bulunan": 72,
+  "marka_toplam": 73,
+  "kategoriler": [
+   {
+    "arama": "c vitamini",
+    "bulunan": 0,
+    "toplam": 66
+   }
+  ]
+ },
+ {
+  "marka": "Supradyn",
+  "marka_arama": "supradyn",
+  "marka_bulunan": 56,
+  "marka_toplam": 57,
+  "kategoriler": [
+   {
+    "arama": "multivitamin",
+    "bulunan": 4,
+    "toplam": 68
+   }
+  ]
+ },
+ {
+  "marka": "Bepanthol",
+  "marka_arama": "bepanthol",
+  "marka_bulunan": 60,
+  "marka_toplam": 61,
+  "kategoriler": [
+   {
+    "arama": "nemlendirici krem",
+    "bulunan": 2,
+    "toplam": 70
+   }
+  ]
+ }
+]

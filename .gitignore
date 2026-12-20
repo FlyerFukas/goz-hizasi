@@ -1,0 +1,19 @@
+# Gecici ham HTML yakalamalari (buyuk, yeniden uretilebilir)
+veri/*.html
+veri/*_ham.md
+veri/tarama_log*.txt
+
+# Firecrawl yerel onbellegi
+.firecrawl/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# NOT: veri/tarama_*.json ve cikti/ BILINCLI olarak depoya dahil -
+# bulgularin kanit dosyalari, silinmemeli.
+
+# Kisisel hazirlik notlari - depoya girmez
+SUNUM.md
+DURUM.md
