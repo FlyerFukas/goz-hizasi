@@ -33,8 +33,8 @@ Ek olarak **reklam baskısı**: arama sayfasındaki vitrin yerleşimlerini kim a
 ## Kurulum
 
 ```bash
-git clone https://github.com/FlyerFukas/goz-hizasi.git
-cd goz-hizasi
+git clone https://github.com/FlyerFukas/eye-level.git
+cd eye-level
 pip install requests beautifulsoup4
 ```
 

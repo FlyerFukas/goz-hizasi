@@ -1,4 +1,4 @@
-# Göz Hizası
+# Eye Level
 
 <p align="center">
   <img src=".github/kapak.gif" alt="Searching for Redoxon shows 72 listings; searching for vitamin C shows none among 66 results" width="100%">
@@ -34,8 +34,8 @@ So shoppers who already know the brand find it. The others never see it. This is
 ## Run it
 
 ```bash
-git clone https://github.com/FlyerFukas/goz-hizasi.git
-cd goz-hizasi
+git clone https://github.com/FlyerFukas/eye-level.git
+cd eye-level
 pip install requests beautifulsoup4
 python src/panel.py     # control panel at http://localhost:8000
 ```
@@ -53,7 +53,7 @@ The scan results are included, so `python src/pano.py` rebuilds the dashboard. A
 
 Sponsored listings are counted apart. Leaving them in pushed the shelf share from 8.2% to 13%. Medicines that cannot be sold online in Turkey are left out, so their absence is not counted as a gap. No language model touches the numbers.
 
-The general version, for any brand, is [RafRadar](https://github.com/FlyerFukas/rafradar-kod).
+The general version, for any brand, is [RafRadar](https://github.com/FlyerFukas/shelf-radar-code).
 
 ## Independence
 
