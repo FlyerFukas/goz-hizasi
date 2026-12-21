@@ -1,5 +1,9 @@
 # Göz Hizası
 
+<p align="center">
+  <img src=".github/kapak.gif" alt="Redoxon aramasında 72 ürün çıkıyor, c vitamini aramasının 66 sonucunda hiç Redoxon yok" width="100%">
+</p>
+
 [English](README.md)
 
 **Bayer Consumer Health Türkiye için dijital raf denetim aracı.**
