@@ -1,7 +1,7 @@
 # Göz Hizası
 
 <p align="center">
-  <img src=".github/kapak.png" alt="Report: searching for Redoxon returns 72 products, searching for vitamin C returns none from the brand" width="100%">
+  <img src=".github/kapak.gif" alt="Searching for Redoxon shows 72 listings; searching for vitamin C shows none among 66 results" width="100%">
 </p>
 
 <p align="center"><b>Who owns the first page of an online search? A digital shelf audit for one brand family on Trendyol and N11.</b></p>
